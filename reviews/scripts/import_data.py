@@ -1,7 +1,7 @@
 import pandas as pd
 import mysql.connector
 
-# Path to CSV (adjust username if not "ABC")
+# Path to CSV 
 csv_path = r"C:\Users\ABC\Desktop\reviews.csv"
 
 # MySQL connection
@@ -36,4 +36,4 @@ for _, row in df.iterrows():
 conn.commit()
 cursor.close()
 conn.close()
-print("✅ Data imported successfully from Desktop!")
+print(" Data imported successfully from Desktop!")
